@@ -19,7 +19,7 @@
   "devDependencies": {
     "@forsakringskassan/apimock-express": "3.2.1",
     "@tsconfig/node22": "22.0.7",
-    "@types/node": "22.20.7",
+    "@types/node": "22.20.8",
     "@typescript/native": "npm:typescript@7.0.2",
     "@vitejs/plugin-vue": "6.1.1",
     "@vue/tsconfig": "0.9.1",
